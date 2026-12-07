@@ -35,20 +35,10 @@ Currently Exploring
 
 ---
 
-📌 Featured Projects
-
-More projects coming soon!
-
----
-
-📊 GitHub Statistics
-
-<!-- Add your GitHub statistics here -->---
-
 🤝 Connect With Me
 
-- GitHub: "@YOUR_USERNAME" (https://github.com/YOUR_USERNAME)
-- LinkedIn: "Your LinkedIn Profile" (YOUR_LINKEDIN_URL)
+- GitHub: https://github.com/VPRvijay
+- LinkedIn: https://www.linkedin.com/in/vijayvpr
 
 ---
 
